@@ -18,7 +18,7 @@ frigate_config: |
       enabled: true
       ffmpeg:
         inputs:
-          - path: http://{FRIGATE_BIRD_1_USERNAME}:{FRIGATE_BIRD_1_PASSWORD}@192.168.51.105:80
+          - path: http://{FRIGATE_BIRD_1_USER}:{FRIGATE_BIRD_1_PASSWORD}@192.168.51.105:80
             roles:
               - detect
               - record
