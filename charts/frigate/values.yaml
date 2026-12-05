@@ -26,3 +26,7 @@ storage_class_name: "nfs"
 # Frigate configuration and recordings storage.
 config_storage_size: "1Gi"
 media_storage_size: "100Gi"
+
+# Existing Kubernetes Secret containing per-camera FRIGATE_<CAMERA>_USER and
+# FRIGATE_<CAMERA>_PASSWORD keys. All Secret keys are exposed to Frigate as environment variables.
+camera_credentials_secret: "frigate-camera-credentials"

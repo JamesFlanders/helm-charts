@@ -17,6 +17,9 @@ spec:
       containers:
         - name: {{ .Values.app }}
           image: "{{ .Values.image }}:{{ .Values.tag }}"
+          envFrom:
+            - secretRef:
+                name: {{ .Values.camera_credentials_secret }}
           ports:
             - name: web
               containerPort: 8971

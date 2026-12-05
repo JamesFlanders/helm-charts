@@ -18,7 +18,7 @@ frigate_config: |
       enabled: true
       ffmpeg:
         inputs:
-          - path: http://192.168.51.105:80
+          - path: http://{FRIGATE_BIRD_1_USERNAME}:{FRIGATE_BIRD_1_PASSWORD}@192.168.51.105:80
             roles:
               - detect
               - record
@@ -27,6 +27,14 @@ frigate_config: |
       ffmpeg:
         inputs:
           - path: rtsp://192.168.51.114:554/main_ch
+            roles:
+              - detect
+              - record
+    dog_1:
+      enabled: true
+      ffmpeg:
+        inputs:
+          - path: rtsp://192.168.51.115:554/main_ch
             roles:
               - detect
               - record
