@@ -1,0 +1,11 @@
+apiVersion: v1
+name: frigate
+description: Helm chart used to deploy Frigate
+home: https://docs.frigate.video/
+icon: https://frigate.video/images/logo.svg
+
+version: 0.1.0
+
+maintainers:
+    - name: James Flanders
+      email: jens.caenen@telenet.be

@@ -1,0 +1,28 @@
+###############################################################
+# Common
+###############################################################
+
+# Name of the application
+app: "frigate"
+
+# Frigate container image
+image: "ghcr.io/blakeblackshear/frigate"
+tag: "0.15.1"
+
+###############################################################
+# Accessibility
+###############################################################
+
+# Name of the DNS record to link to the container.
+host: "frigate.caenen.net"
+
+###############################################################
+# Volumes and Storage
+###############################################################
+
+# Name of the StorageClass to use for the PersistentVolumeClaims.
+storage_class_name: "nfs"
+
+# Frigate configuration and recordings storage.
+config_storage_size: "1Gi"
+media_storage_size: "100Gi"
