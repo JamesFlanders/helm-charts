@@ -4,7 +4,7 @@ description: Helm chart used to deploy Frigate
 home: https://docs.frigate.video/
 icon: https://frigate.video/images/logo.svg
 
-version: 0.1.2
+version: 0.1.3
 
 maintainers:
     - name: James Flanders
