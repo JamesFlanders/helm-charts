@@ -5,6 +5,14 @@ frigate_config: |
   tls:
     enabled: false
 
+  record:
+    enabled: true
+    retain:
+      # Use a very long normal retention window. Frigate's low-disk cleanup
+      # removes the oldest recordings when storage is nearly full.
+      days: 36500
+      mode: all
+
   cameras:
     bird_1:
       enabled: true
@@ -13,6 +21,7 @@ frigate_config: |
           - path: http://192.168.51.105:80
             roles:
               - detect
+              - record
     toad_1:
       enabled: true
       ffmpeg:
@@ -20,3 +29,4 @@ frigate_config: |
           - path: rtsp://192.168.51.114:554/main_ch
             roles:
               - detect
+              - record
