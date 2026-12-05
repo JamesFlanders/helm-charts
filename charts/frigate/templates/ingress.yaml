@@ -5,7 +5,6 @@ metadata:
   annotations:
     app.kubernetes.io/ingress.class: "traefik"
     cert-manager.io/cluster-issuer: "cert-manager-cluster-issuer"
-    traefik.ingress.kubernetes.io/service.serversscheme: "https"
 spec:
   tls:
     - hosts:
