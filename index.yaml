@@ -303,6 +303,19 @@ entries:
     version: 0.1.0
   frigate:
   - apiVersion: v1
+    created: "2026-12-05T10:45:13.274073787Z"
+    description: Helm chart used to deploy Frigate
+    digest: 7be9e109b0efe09a267991e1ac1ea86bdad5d99f524137f93c353ff5e3aba87d
+    home: https://docs.frigate.video/
+    icon: https://frigate.video/images/logo.svg
+    maintainers:
+    - email: jens.caenen@telenet.be
+      name: James Flanders
+    name: frigate
+    urls:
+    - https://github.com/JamesFlanders/helm-charts/releases/download/frigate-0.1.1/frigate-0.1.1.tgz
+    version: 0.1.1
+  - apiVersion: v1
     created: "2026-12-05T10:21:14.117901218Z"
     description: Helm chart used to deploy Frigate
     digest: 21efd05149c84ade119e518d5728f763b811c10b2a90b70761626961696a4737
@@ -784,4 +797,4 @@ entries:
     urls:
     - https://github.com/JamesFlanders/helm-charts/releases/download/teamspeak6-server-0.1.4/teamspeak6-server-0.1.4.tgz
     version: 0.1.4
-generated: "2026-12-05T10:21:14.117999506Z"
+generated: "2026-12-05T10:45:13.274132244Z"
