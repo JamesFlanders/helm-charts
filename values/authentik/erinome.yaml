@@ -4,6 +4,8 @@
 # helm install authentik goauthentik/authentik --values values.yaml -n erinome
 
 global:
+  image:
+    tag: 2026.5.6
   namespaceOverride: erinome
 
 authentik:
