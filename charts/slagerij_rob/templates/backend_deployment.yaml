@@ -23,6 +23,7 @@ spec:
           - database
           - upgrade
           - head
+          - --no-prompt
         env:
           - name: DB_USERNAME
             valueFrom:
