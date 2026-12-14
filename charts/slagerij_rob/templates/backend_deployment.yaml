@@ -12,6 +12,38 @@ spec:
       labels:
         app: {{ .Values.app }}-backend
     spec:
+      initContainers:
+      - name: {{ .Values.app }}-database-migration
+        image: "ghcr.io/jamesflanders/{{.Values.app}}-backend:{{ .Values.tag_backend }}"
+        command:
+          - uv
+          - run
+          - litestar
+          - --app=slagerij_rob.entrypoints.api.app:app
+          - database
+          - upgrade
+          - head
+        env:
+          - name: DB_USERNAME
+            valueFrom:
+              secretKeyRef:
+                key: username
+                name: {{ .Values.secret_name }}
+          - name: DB_PASSWORD
+            valueFrom:
+              secretKeyRef:
+                key: password
+                name: {{ .Values.secret_name }}
+          - name: DB_HOSTNAME
+            valueFrom:
+              secretKeyRef:
+                key: hostname
+                name: {{ .Values.secret_name }}
+          - name: DB_PORT
+            valueFrom:
+              secretKeyRef:
+                key: port
+                name: {{ .Values.secret_name }}
       containers:
       - name: {{ .Values.app }}-backend
         image: "ghcr.io/jamesflanders/{{.Values.app}}-backend:{{ .Values.tag_backend }}"
