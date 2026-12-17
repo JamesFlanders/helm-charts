@@ -590,6 +590,23 @@ entries:
     version: 0.1.0
   slagerij-rob:
   - apiVersion: v2
+    created: "2026-12-17T18:46:56.00826364Z"
+    description: Helm chart used to deploy the Slagerij Rob application for Kubernetes
+    digest: a1bdde7ca14e7be03e4d1ed0f64e35b7f723b29e60997d4e4713c3671f06f73a
+    home: https://github.com/JamesFlanders/
+    icon: https://i.imgur.com/sD0RTlG.png
+    maintainers:
+    - email: jens.caenen@telenet.be
+      name: James Flanders
+    name: slagerij-rob
+    sources:
+    - https://github.com/JamesFlanders/slagerij-rob-backend
+    - https://github.com/JamesFlanders/slagerij-rob-frontend
+    type: application
+    urls:
+    - https://github.com/JamesFlanders/helm-charts/releases/download/slagerij-rob-0.1.9/slagerij-rob-0.1.9.tgz
+    version: 0.1.9
+  - apiVersion: v2
     created: "2026-12-16T17:21:19.388108815Z"
     description: Helm chart used to deploy the Slagerij Rob application for Kubernetes
     digest: 57c82e7969cfedfeb27ca04d4d69930dabeaff41fbda457086c71652acce1fcf
@@ -936,4 +953,4 @@ entries:
     urls:
     - https://github.com/JamesFlanders/helm-charts/releases/download/teamspeak6-server-0.1.4/teamspeak6-server-0.1.4.tgz
     version: 0.1.4
-generated: "2026-12-16T17:21:19.38828747Z"
+generated: "2026-12-17T18:46:56.008359475Z"
